@@ -1,0 +1,5 @@
+{
+  "name": "Pancreas Digital Twin",
+  "description": "An AI-based demonstrator for early detection of pancreas disorders using CT images. This application simulates the analysis of a CT scan to identify the pancreas and potential tumors, providing segmentation masks, explainability maps (Grad-CAM), and performance metrics.",
+  "requestFramePermissions": []
+}
